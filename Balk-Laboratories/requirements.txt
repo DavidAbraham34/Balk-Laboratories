@@ -1,0 +1,1 @@
+# Dependencias del proyecto, una por línea (ej. numpy, pandas)

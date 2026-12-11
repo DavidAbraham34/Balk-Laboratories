@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo como se indica a continuación."
+title: "BALK Laboratories"
+abstract: "[Descripción breve del proyecto]"
+authors:
+  - name: "BALK Laboratories"
+  - family-names: "[Apellido]"
+    given-names: "David Abraham"
+    affiliation: "BALK Laboratories"
+repository-code: "https://github.com/DavidAbraham34/Balk-Laboratories"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-11
+keywords:
+  - "[palabra clave 1]"
+  - "[palabra clave 2]"
